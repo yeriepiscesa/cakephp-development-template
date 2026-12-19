@@ -1,8 +1,18 @@
 # CakePHP Custom Architecture
 
-**CakePHP 5.4 · Modular monolith · Edisi 0.1 · 19 Desember 2026**
+**CakePHP 5.4 · Modular monolith · Edisi 0.2 · 19 Desember 2026**
 
 Mulai dari fitur CakePHP dan plugin yang sudah tersedia. Tambahkan satu lapisan ketika ada masalah spesifik yang bisa dijelaskan dan diuji. Paket ini merekam keputusan desain serta kriteria review. Implementasi dan hasil uji aplikasi perlu diverifikasi terpisah.
+
+## Jalankan contoh
+
+[Lima contoh implementasi CakePHP 5.4](examples/README.md) mencakup CRUD, service sederhana, kontrak API, panggilan antar-plugin dan transaksi. Gunakan PHP 8.4 dengan PDO SQLite dan Composer 2.
+
+```sh
+cd examples
+composer install
+composer test
+```
 
 ## Mulai dari jenis perubahan
 
@@ -33,4 +43,4 @@ Untuk perubahan arsitektur, catat masalah dan hasil yang diinginkan di log keput
 
 ## Cakupan
 
-Nama Orders, Inventory dan Billing adalah contoh. Paket ini tidak memasang dependensi, mengubah CrudConnect, mengaktifkan CI atau menghasilkan spesifikasi OpenAPI. Tautan referensi ada di dokumen terkait.
+Orders, Inventory dan Cities berbagi data uji SQLite sementara. Billing masih berupa ilustrasi desain. Contoh menggunakan JSON dan menyertakan skema OpenAPI manual. Implementasi autentikasi host, CI dan pengujian konkurensi pada database target tetap menjadi tanggung jawab aplikasi.

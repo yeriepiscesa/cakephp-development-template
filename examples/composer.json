@@ -1,0 +1,45 @@
+{
+    "name": "examples/cakephp-custom-architecture",
+    "description": "Contoh modular monolith CakePHP 5.4 dengan database SQLite sementara",
+    "type": "project",
+    "repositories": [
+        {
+            "type": "package",
+            "package": {
+                "name": "yeriepiscesa/cakephp-crud-connect",
+                "version": "dev-master",
+                "type": "cakephp-plugin",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/yeriepiscesa/cakephp-crud-connect/zipball/4dd649d08c8eba9aca30280331c6dccdf7bf35b9",
+                    "reference": "4dd649d08c8eba9aca30280331c6dccdf7bf35b9"
+                },
+                "autoload": {"psr-4": {"CrudConnect\\": "src/"}},
+                "require": {
+                    "php": ">=8.4",
+                    "cakephp/cakephp": "^5.3",
+                    "friendsofcake/crud": "^7.2",
+                    "friendsofcake/search": "^7.7"
+                }
+            }
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "ext-pdo_sqlite": "*",
+        "cakephp/cakephp": "5.4.*",
+        "cakephp/authorization": "^3.0",
+        "yeriepiscesa/cakephp-crud-connect": "dev-master"
+    },
+    "autoload": {
+        "psr-4": {
+            "Cities\\": "basic-crud/src/",
+            "Orders\\": ["simple-service/src/", "api-contract/src/", "transaction/src/"],
+            "Inventory\\": "cross-plugin/src/"
+        }
+    },
+    "scripts": {
+        "test": "@php tests/run.php"
+    },
+    "config": {"allow-plugins": false}
+}

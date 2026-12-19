@@ -2,7 +2,7 @@
 
 [Indeks](../README.md) · [Checklist dan ID skenario](REVIEW.md)
 
-**19 Desember 2026 · Revisi 0.1**  
+**19 Desember 2026 · Revisi 0.2**  
 Rangkuman kesepakatan desain untuk CakePHP 5.4. Status pedoman menunjukkan keputusan yang dipakai saat merancang fitur. Status penerapan pada aplikasi memerlukan bukti tersendiri.
 
 ## Keputusan yang menjadi pedoman
@@ -21,6 +21,10 @@ Rangkuman kesepakatan desain untuk CakePHP 5.4. Status pedoman menunjukkan keput
 | D10 | Logging terstruktur dan audit sesuai sensitivitas | Memungkinkan penelusuran tanpa mencatat rahasia. Event, queue dan outbox bersyarat | T09, T10 |
 | D11 | Verifikasi instruksi agent melalui pengujian dan review dependensi | Mendeteksi regresi akses dan perubahan batas modul sejak awal | T01–T12 sesuai risiko |
 
+## Bukti dari contoh
+
+[Contoh 0.2](../examples/README.md) menggunakan CakePHP 5.4.5 dan CrudConnect dengan commit yang dikunci. Skenario lokal mencakup scope akses, validasi, DI, penolakan antar-plugin, rollback, retry dan kegagalan listener. OpenAPI 3.0.3 disusun manual untuk satu endpoint. Q01–Q05 tetap perlu ditinjau sesuai konfigurasi aplikasi tujuan.
+
 ## Hal yang masih terbuka
 
 | ID | Perlu diputuskan ketika | Bukti yang dibutuhkan |
@@ -38,3 +42,4 @@ Tambahkan ID baru untuk keputusan yang mengubah perilaku. Catat tanggal, konteks
 | Tanggal | Revisi | Perubahan |
 | --- | --- | --- |
 | 19 Desember 2026 | 0.1 | Konsolidasi alur MVC, CrudConnect, kontrak Domain, DI terdistribusi dan aturan hasil review awal |
+| 19 Desember 2026 | 0.2 | Tambah lima contoh yang dapat dijalankan, kontrak laporan dan pengujian SQLite. |

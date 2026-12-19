@@ -2,6 +2,8 @@
 
 Baca aturan ini sebelum mengubah kode. Pertahankan pola yang sudah digunakan plugin. Pilih implementasi paling sederhana yang memenuhi kebutuhan dan dapat diuji.
 
+Lihat [contoh implementasi](examples/README.md) dan pilih jalur yang paling dekat dengan fitur. Jika mengubah contoh di repositori ini, jalankan `composer install` dan `composer test` dari `examples/`. Pertahankan fixture dan identity simulasi di area tes.
+
 ## Pilih jalur paling pendek
 
 1. Periksa route, controller, policy, Table, konfigurasi plugin, contoh terdekat dan tes yang tersedia. Identifikasi plugin pemilik resource.
